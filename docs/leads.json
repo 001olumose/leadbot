@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T19:16:03+00:00",
+ "generated": "2026-11-28T15:37:22+00:00",
  "count": 40,
  "leads": [
   {
@@ -258,6 +258,31 @@
    "contact": "link",
    "kind": "gig",
    "qualified": true
+  },
+  {
+   "score": 38,
+   "title": "Fundastic Brand Identity Design",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-11-28",
+   "url": "https://www.freelancer.com/projects/branding/Fundastic-Brand-Identity-Design.html",
+   "matched": [
+    "brand identity",
+    "design",
+    "brand",
+    "logo",
+    "graphic design",
+    "typography"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
   },
   {
    "score": 38,
@@ -778,6 +803,31 @@
   },
   {
    "score": 27,
+   "title": "Staff Product Designer",
+   "source": "jobspresso",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-11-28",
+   "url": "https://jobspresso.co/job/staff-product-designer-etsy/",
+   "matched": [
+    "designer",
+    "design",
+    "data analyst",
+    "visa sponsorship",
+    "sponsorship",
+    "brand"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 27,
    "title": "Automotive Instagram Reels Influencer Needed",
    "source": "freelancer.com",
    "company": "",
@@ -887,51 +937,6 @@
     "video editing",
     "reels",
     "video"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "city": ""
-  },
-  {
-   "score": 27,
-   "title": "Construction Excel Analysis and Presentation",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-22",
-   "url": "https://www.freelancer.com/projects/building-surveyors/Construction-Excel-Analysis-Presentation.html",
-   "matched": [
-    "excel",
-    "presentation",
-    "data analysis",
-    "data entry",
-    "survey"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "city": ""
-  },
-  {
-   "score": 27,
-   "title": "3 clients asked for design & illustration help this week: 1. A client needs a Figma & graphics designer for a short… 2.…",
-   "source": "bluesky",
-   "company": "intentpond.bsky.social",
-   "location": "Remote / worldwide",
-   "posted": "2026-11-22",
-   "url": "https://bsky.app/profile/intentpond.bsky.social/post/3n2vhksclth2n",
-   "matched": [
-    "figma",
-    "designer",
-    "design",
-    "graphic design"
    ],
    "email": "",
    "contact": "link",
