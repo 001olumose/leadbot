@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T15:37:22+00:00",
+ "generated": "2026-11-28T17:53:46+00:00",
  "count": 40,
  "leads": [
   {
@@ -378,6 +378,31 @@
    "city": ""
   },
   {
+   "score": 35,
+   "title": "Recreate Social Media Reels",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-11-28",
+   "url": "https://www.freelancer.com/projects/social-media-marketing/Recreate-Social-Media-Reels.html",
+   "matched": [
+    "reels",
+    "social media",
+    "graphic design",
+    "video edit",
+    "animation",
+    "video editing"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
    "score": 34,
    "title": "YouTube Brand Promotion Video Needed",
    "source": "freelancer.com",
@@ -687,6 +712,31 @@
   },
   {
    "score": 28,
+   "title": "YouTube Video Review and Feedback",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-11-28",
+   "url": "https://www.freelancer.com/projects/video-editing/YouTube-Video-Review-Feedback.html",
+   "matched": [
+    "video",
+    "youtube",
+    "content writ",
+    "video edit",
+    "video editing",
+    "editing"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 28,
    "title": "Three years ago, running a digital project meant hiring a writer, a video editor, and a designer. Today, one person wit…",
    "source": "bluesky",
    "company": "findflare02.bsky.social",
@@ -897,53 +947,6 @@
    "prospect": false,
    "category": "",
    "need": "",
-   "city": ""
-  },
-  {
-   "score": 27,
-   "title": "Personal Video Edit",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-24",
-   "url": "https://www.freelancer.com/projects/video-post-editing/Personal-Video-Edit.html",
-   "matched": [
-    "video edit",
-    "video",
-    "video editing",
-    "editing"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 27,
-   "title": "High-Energy Basketball Shorts Editor",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-23",
-   "url": "https://www.freelancer.com/projects/video-production/High-Energy-Basketball-Shorts-Editor.html",
-   "matched": [
-    "editor",
-    "video edit",
-    "animation",
-    "video editing",
-    "reels",
-    "video"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
    "city": ""
   }
  ]
