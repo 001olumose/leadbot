@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T02:28:51+00:00",
+ "generated": "2026-12-02T07:22:31+00:00",
  "count": 40,
  "leads": [
   {
@@ -164,6 +164,30 @@
    "qualified": true,
    "prospect": false,
    "category": "",
+   "city": ""
+  },
+  {
+   "score": 43,
+   "title": "Video Editing Needed",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-02",
+   "url": "https://www.freelancer.com/projects/audio-editing/Video-Editing-Needed.html",
+   "matched": [
+    "video edit",
+    "video editing",
+    "video",
+    "editing",
+    "brand"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
    "city": ""
   },
   {
@@ -923,30 +947,6 @@
     "poster",
     "social media",
     "graphic design"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 29,
-   "title": "Elegant Interior Portfolio Web Design",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-25",
-   "url": "https://www.freelancer.com/projects/ui-design/Elegant-Interior-Portfolio-Web-Design.html",
-   "matched": [
-    "web design",
-    "design",
-    "graphic design",
-    "website design",
-    "figma"
    ],
    "email": "",
    "contact": "link",
