@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T07:21:10+00:00",
+ "generated": "2026-12-03T12:04:30+00:00",
  "count": 40,
  "leads": [
   {
@@ -550,6 +550,31 @@
   },
   {
    "score": 34,
+   "title": "Canva 101: Graphic Design Basics for Blogging, Social Media, & More Hey all! A few weeks ago, someone requested that I…",
+   "source": "mastodon #graphicdesign",
+   "company": "",
+   "location": "Remote / worldwide",
+   "posted": "2026-12-03",
+   "url": "https://faithfictionandfairytales.wordpress.com/2026/12/03/canva-101-graphic-design-basics-for-blogging-social-media-more/",
+   "matched": [
+    "graphic design",
+    "blogging",
+    "design",
+    "social media",
+    "blog",
+    "video"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 34,
    "title": "Professional Instagram Video Edit",
    "source": "freelancer.com",
    "company": "",
@@ -923,31 +948,6 @@
     "logo",
     "graphic design",
     "website design"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 30,
-   "title": "The Alkera Brand Identity by Artone Studio Packs an Alchemy Lab Into One Letter Data tooling brands love a gradient and…",
-   "source": "mastodon #graphicdesign",
-   "company": "",
-   "location": "Remote / worldwide",
-   "posted": "2026-11-26",
-   "url": "https://weandthecolor.com/the-alkera-brand-identity-by-artone-studio-packs-an-alchemy-lab-into-one-letter/213498",
-   "matched": [
-    "brand identity",
-    "brand",
-    "case study",
-    "logo",
-    "graphic design",
-    "designer"
    ],
    "email": "",
    "contact": "link",
