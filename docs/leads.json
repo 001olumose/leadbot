@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T07:22:31+00:00",
+ "generated": "2026-12-03T07:21:10+00:00",
  "count": 40,
  "leads": [
   {
@@ -49,6 +49,30 @@
    "qualified": true,
    "prospect": false,
    "category": "",
+   "city": ""
+  },
+  {
+   "score": 48,
+   "title": "Instagram Reels Video Editing",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-03",
+   "url": "https://www.freelancer.com/projects/adobe-premiere-pro/Instagram-Reels-Video-Editing-40848086.html",
+   "matched": [
+    "video edit",
+    "video editing",
+    "reels",
+    "video",
+    "editing"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
    "city": ""
   },
   {
@@ -620,6 +644,31 @@
   },
   {
    "score": 33,
+   "title": "Hairstylist Social Media Content Editing",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-03",
+   "url": "https://www.freelancer.com/projects/social-media-marketing/Hairstylist-Social-Media-Content-Editing.html",
+   "matched": [
+    "editing",
+    "social media",
+    "graphic design",
+    "video edit",
+    "video editing",
+    "design"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 33,
    "title": "Diseño de Logo y Banners VoltWay",
    "source": "freelancer.com",
    "company": "",
@@ -632,6 +681,31 @@
     "graphic design",
     "design",
     "typography",
+    "brand"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 32,
+   "title": "Graphic Designer (m/w/d) – Gym- & Sportswear",
+   "source": "arbeitnow",
+   "company": "Angelgym GmbH",
+   "location": "Berlin",
+   "posted": "2026-12-02",
+   "url": "https://www.arbeitnow.com/jobs/companies/angelgym-gmbh/graphic-designer-gym-sportswear-berlin-299868",
+   "matched": [
+    "graphic design",
+    "designer",
+    "design",
+    "logo",
+    "figma",
     "brand"
    ],
    "email": "",
@@ -874,79 +948,6 @@
     "logo",
     "graphic design",
     "designer"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 29,
-   "title": "WordPress Review Articles & Images",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-12-01",
-   "url": "https://www.freelancer.com/projects/wordpress/WordPress-Review-Articles-Images.html",
-   "matched": [
-    "article",
-    "wordpress",
-    "content writ",
-    "blog",
-    "graphic design",
-    "design"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 29,
-   "title": "Cinematic Tekken Video Edit",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-29",
-   "url": "https://www.freelancer.com/projects/sound-design/Cinematic-Tekken-Video-Edit.html",
-   "matched": [
-    "video edit",
-    "video",
-    "editor",
-    "video editing",
-    "design",
-    "editing"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 29,
-   "title": "Social Media Product Poster Design",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-26",
-   "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Product-Poster-Design.html",
-   "matched": [
-    "design",
-    "poster",
-    "social media",
-    "graphic design"
    ],
    "email": "",
    "contact": "link",
