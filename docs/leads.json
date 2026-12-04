@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:54:24+00:00",
+ "generated": "2026-12-04T18:25:44+00:00",
  "count": 40,
  "leads": [
   {
@@ -146,6 +146,30 @@
    "qualified": true,
    "prospect": false,
    "category": "",
+   "city": ""
+  },
+  {
+   "score": 43,
+   "title": "Clean Podcast Video Editing",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-04",
+   "url": "https://www.freelancer.com/projects/adobe-premiere-pro/Clean-Podcast-Video-Editing-40850700.html",
+   "matched": [
+    "video edit",
+    "video editing",
+    "video",
+    "editing",
+    "youtube"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
    "city": ""
   },
   {
@@ -677,6 +701,31 @@
   },
   {
    "score": 32,
+   "title": "Academic Research Proposal Writer",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-04",
+   "url": "https://www.freelancer.com/projects/academic-writing/Academic-Research-Proposal-Writer.html",
+   "matched": [
+    "proposal writ",
+    "proposal",
+    "article",
+    "research writ",
+    "editing",
+    "report writing"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 32,
    "title": "Graphic Designer (m/w/d) – Gym- & Sportswear",
    "source": "arbeitnow",
    "company": "Angelgym GmbH",
@@ -914,56 +963,6 @@
    "contact": "link",
    "kind": "gig",
    "qualified": true
-  },
-  {
-   "score": 30,
-   "title": "Looking for a UI/UX Designer for a Healthcare Platform",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-27",
-   "url": "https://www.freelancer.com/projects/ui-design/Looking-for-Designer-for-Healthcare-40839153.html",
-   "matched": [
-    "designer",
-    "design",
-    "landing page",
-    "logo",
-    "graphic design",
-    "website design"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 29,
-   "title": "Survey and assessment of implementation of the Political Declaration on explosive weapons in populated areas (2027)",
-   "source": "reliefweb",
-   "company": "International Network on Explosive Weapons",
-   "location": "Remote",
-   "posted": "2026-11-30",
-   "url": "https://reliefweb.int/job/4240482/survey-and-assessment-implementation-political-declaration-explosive-weapons-populated-areas-2027",
-   "matched": [
-    "survey",
-    "assessment",
-    "article",
-    "dashboard",
-    "proposal",
-    "design"
-   ],
-   "email": "i***@inew.org",
-   "contact": "email",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
   }
  ]
 }
