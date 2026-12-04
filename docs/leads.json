@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T12:04:30+00:00",
+ "generated": "2026-12-04T14:54:24+00:00",
  "count": 40,
  "leads": [
   {
@@ -74,48 +74,6 @@
    "category": "",
    "need": "",
    "city": ""
-  },
-  {
-   "score": 47,
-   "title": "Lead Evaluator for Baseline Assessment of Multi-Year Grants for Human Rights Organisations",
-   "source": "reliefweb",
-   "company": "Fund for Global Human Rights",
-   "location": "Remote",
-   "posted": "2026-11-19",
-   "url": "https://reliefweb.int/job/4239067/lead-evaluator-baseline-assessment-multi-year-grants-human-rights-organisations",
-   "matched": [
-    "grant",
-    "baseline",
-    "assessment",
-    "data analysis",
-    "harvest",
-    "proposal"
-   ],
-   "email": "m***@fghr.org",
-   "contact": "email",
-   "kind": "gig",
-   "qualified": true
-  },
-  {
-   "score": 47,
-   "title": "Consultancy for ECW FER Drought Response Project Baseline & Endline Evaluation",
-   "source": "reliefweb",
-   "company": "Norwegian Refugee Council",
-   "location": "Somalia",
-   "posted": "2026-11-19",
-   "url": "https://reliefweb.int/job/4239028/consultancy-ecw-fer-drought-response-project-baseline-endline-evaluation",
-   "matched": [
-    "evaluation",
-    "baseline",
-    "data analysis",
-    "statistical",
-    "survey",
-    "proposal"
-   ],
-   "email": "s***@nrc.no",
-   "contact": "email",
-   "kind": "gig",
-   "qualified": true
   },
   {
    "score": 45,
@@ -865,6 +823,30 @@
   },
   {
    "score": 31,
+   "title": "🎬 Animation, VFX & motion design jobs, hiring now • Integrated Designer, Motion & OOH — Reflex Media · Remote · United…",
+   "source": "mastodon #motiondesign",
+   "company": "",
+   "location": "Remote / worldwide",
+   "posted": "2026-12-04",
+   "url": "https://mastodon.social/@repertura/117728532530529664",
+   "matched": [
+    "animation",
+    "designer",
+    "design",
+    "motion design",
+    "motion graphic"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 31,
    "title": "Consultancy: Baseline & endline assessment on “Strengthening Regional Pathways to Safe Return, Reintegration and Conflict prevention in MENA”",
    "source": "reliefweb",
    "company": "Geneva Call",
@@ -951,6 +933,31 @@
    ],
    "email": "",
    "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 29,
+   "title": "Survey and assessment of implementation of the Political Declaration on explosive weapons in populated areas (2027)",
+   "source": "reliefweb",
+   "company": "International Network on Explosive Weapons",
+   "location": "Remote",
+   "posted": "2026-11-30",
+   "url": "https://reliefweb.int/job/4240482/survey-and-assessment-implementation-political-declaration-explosive-weapons-populated-areas-2027",
+   "matched": [
+    "survey",
+    "assessment",
+    "article",
+    "dashboard",
+    "proposal",
+    "design"
+   ],
+   "email": "i***@inew.org",
+   "contact": "email",
    "kind": "gig",
    "qualified": true,
    "prospect": false,
