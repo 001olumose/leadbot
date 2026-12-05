@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:25:44+00:00",
+ "generated": "2026-12-05T15:39:37+00:00",
  "count": 40,
  "leads": [
   {
@@ -726,6 +726,29 @@
   },
   {
    "score": 32,
+   "title": "⚡ Remote Social & Motion Brand Designer at OKX",
+   "source": "mastodon #designjobs",
+   "company": "",
+   "location": "Remote / worldwide",
+   "posted": "2026-12-04",
+   "url": "https://mastodon.social/@Remotely/117730186010519082",
+   "matched": [
+    "brand design",
+    "designer",
+    "design",
+    "brand"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 32,
    "title": "Graphic Designer (m/w/d) – Gym- & Sportswear",
    "source": "arbeitnow",
    "company": "Angelgym GmbH",
@@ -942,27 +965,6 @@
    "prospect": false,
    "category": "",
    "city": ""
-  },
-  {
-   "score": 31,
-   "title": "Beginner and newly experienced Levels Content Writing Task",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-21",
-   "url": "https://www.freelancer.com/projects/blog-writing/Beginner-newly-experienced-Levels.html",
-   "matched": [
-    "content writ",
-    "ghostwrit",
-    "copywrit",
-    "blog post",
-    "blog",
-    "article"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true
   }
  ]
 }
