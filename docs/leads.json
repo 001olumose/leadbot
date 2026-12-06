@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T18:31:29+00:00",
+ "generated": "2026-12-06T15:43:40+00:00",
  "count": 40,
  "leads": [
   {
@@ -197,31 +197,6 @@
    "city": ""
   },
   {
-   "score": 43,
-   "title": "YouTube Video Editing Long-form edits with clean cuts, B-roll, graphics and chapter-friendly structure",
-   "source": "mastodon #videoediting",
-   "company": "",
-   "location": "Remote / worldwide",
-   "posted": "2026-11-21",
-   "url": "https://mastodon.social/@NexonEnterprise/117654440784946506",
-   "matched": [
-    "video edit",
-    "video editing",
-    "video",
-    "youtube",
-    "editing",
-    "thumbnail"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
    "score": 41,
    "title": "Design a Luxury One-Page Shoppable Landing Page for a Women's Activewear Brand",
    "source": "freelancer.com",
@@ -343,26 +318,6 @@
    "category": "",
    "need": "",
    "city": ""
-  },
-  {
-   "score": 39,
-   "title": "Beginner Logo Designer Needed for Small Business Branding",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-21",
-   "url": "https://www.freelancer.com/projects/adobe-illustrator/Beginner-Logo-Designer-Needed-for-40829240.html",
-   "matched": [
-    "logo",
-    "designer",
-    "design",
-    "brand",
-    "graphic design"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true
   },
   {
    "score": 38,
@@ -627,27 +582,6 @@
    "category": "",
    "need": "",
    "city": ""
-  },
-  {
-   "score": 34,
-   "title": "YouTube Brand Promotion Video Needed",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-21",
-   "url": "https://www.freelancer.com/projects/motion-graphics/YouTube-Brand-Promotion-Video-Needed.html",
-   "matched": [
-    "video",
-    "youtube",
-    "brand",
-    "motion graphic",
-    "video edit",
-    "animation"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true
   },
   {
    "score": 33,
@@ -964,6 +898,79 @@
    "qualified": true,
    "prospect": false,
    "category": "",
+   "city": ""
+  },
+  {
+   "score": 30,
+   "title": "Simple 30-second Promo Video Edit",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-06",
+   "url": "https://www.freelancer.com/projects/social-media-marketing/Simple-second-Promo-Video-Edit.html",
+   "matched": [
+    "video edit",
+    "video",
+    "video editing",
+    "reels",
+    "editing",
+    "social media"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 23,
+   "title": "Accurate Data Entry Support",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-06",
+   "url": "https://www.freelancer.com/projects/data-management/Accurate-Data-Entry-Support-40853137.html",
+   "matched": [
+    "data entry",
+    "data analysis",
+    "excel",
+    "annotation"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 22,
+   "title": "Minimalist Christmas Card Poster Templates Win When They Use Fewer Than Four Shapes Quite often, minimalist Christmas c…",
+   "source": "mastodon #graphicdesign",
+   "company": "",
+   "location": "Remote / worldwide",
+   "posted": "2026-12-06",
+   "url": "https://weandthecolor.com/minimalist-christmas-card-poster-templates-win-when-they-use-fewer-than-four-shapes/213701",
+   "matched": [
+    "poster",
+    "logo",
+    "graphic design",
+    "designer",
+    "design",
+    "thumbnail"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
    "city": ""
   }
  ]
