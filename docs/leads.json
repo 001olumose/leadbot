@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:43:40+00:00",
+ "generated": "2026-12-06T18:20:43+00:00",
  "count": 40,
  "leads": [
   {
@@ -829,6 +829,31 @@
   },
   {
    "score": 31,
+   "title": "Modern Graphic Design Support -- 2",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-06",
+   "url": "https://www.freelancer.com/projects/photo-editing/Modern-Graphic-Design-Support.html",
+   "matched": [
+    "graphic design",
+    "design",
+    "logo",
+    "banner",
+    "poster",
+    "editing"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 31,
    "title": "🎬 Animation, VFX & motion design jobs, hiring now • Integrated Designer, Motion & OOH — Reflex Media · Remote · United…",
    "source": "mastodon #motiondesign",
    "company": "",
@@ -926,43 +951,18 @@
    "city": ""
   },
   {
-   "score": 23,
-   "title": "Accurate Data Entry Support",
+   "score": 28,
+   "title": "Local Services Website Design",
    "source": "freelancer.com",
    "company": "",
    "location": "Remote",
    "posted": "2026-12-06",
-   "url": "https://www.freelancer.com/projects/data-management/Accurate-Data-Entry-Support-40853137.html",
+   "url": "https://www.freelancer.com/projects/web-design/Local-Services-Website-Design.html",
    "matched": [
-    "data entry",
-    "data analysis",
-    "excel",
-    "annotation"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 22,
-   "title": "Minimalist Christmas Card Poster Templates Win When They Use Fewer Than Four Shapes Quite often, minimalist Christmas c…",
-   "source": "mastodon #graphicdesign",
-   "company": "",
-   "location": "Remote / worldwide",
-   "posted": "2026-12-06",
-   "url": "https://weandthecolor.com/minimalist-christmas-card-poster-templates-win-when-they-use-fewer-than-four-shapes/213701",
-   "matched": [
-    "poster",
-    "logo",
-    "graphic design",
-    "designer",
+    "website design",
     "design",
-    "thumbnail"
+    "graphic design",
+    "web design"
    ],
    "email": "",
    "contact": "link",
