@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:25:10+00:00",
+ "generated": "2026-12-08T21:36:28+00:00",
  "count": 40,
  "leads": [
   {
@@ -360,6 +360,29 @@
     "video editing",
     "video",
     "editing"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 36,
+   "title": "New client request · Brand & identity · found 34 min ago A client needs a creative logo designer. #freelance #design",
+   "source": "bluesky",
+   "company": "intentpond.bsky.social",
+   "location": "Remote / worldwide",
+   "posted": "2026-12-08",
+   "url": "https://bsky.app/profile/intentpond.bsky.social/post/3n46qkcody42i",
+   "matched": [
+    "logo",
+    "designer",
+    "design",
+    "brand"
    ],
    "email": "",
    "contact": "link",
@@ -906,18 +929,16 @@
   },
   {
    "score": 26,
-   "title": "Social Media Trailer Remodel Videos",
-   "source": "freelancer.com",
+   "title": "⚡ Remote Graphic Designer (In-House) at Foundry for Good",
+   "source": "mastodon #designjobs",
    "company": "",
-   "location": "Remote",
-   "posted": "2026-12-07",
-   "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Trailer-Remodel-Videos.html",
+   "location": "Remote / worldwide",
+   "posted": "2026-12-08",
+   "url": "https://mastodon.social/@Remotely/117752499614009356",
    "matched": [
-    "video",
-    "social media",
-    "video edit",
-    "video editing",
-    "editing"
+    "graphic design",
+    "designer",
+    "design"
    ],
    "email": "",
    "contact": "link",
@@ -930,42 +951,18 @@
   },
   {
    "score": 26,
-   "title": "Headline: \"Graphic Designer for ISIS Sentenced to 15 Years in Prison\" ...and *yet*, the people who whomp out their blan…",
-   "source": "mastodon #graphicdesign",
-   "company": "",
-   "location": "Remote / worldwide",
-   "posted": "2026-12-07",
-   "url": "https://tech.lgbt/@umbraroze/117745639306612468",
-   "matched": [
-    "graphic design",
-    "designer",
-    "design",
-    "flyer"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 23,
-   "title": "Complete Five Job Assessments",
+   "title": "Social Media Trailer Remodel Videos",
    "source": "freelancer.com",
    "company": "",
    "location": "Remote",
-   "posted": "2026-12-08",
-   "url": "https://www.freelancer.com/projects/writing/Complete-Five-Job-Assessments.html",
+   "posted": "2026-12-07",
+   "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Trailer-Remodel-Videos.html",
    "matched": [
-    "assessment",
-    "content writ",
-    "technical writ",
-    "proofread",
-    "editing",
-    "report writing"
+    "video",
+    "social media",
+    "video edit",
+    "video editing",
+    "editing"
    ],
    "email": "",
    "contact": "link",
