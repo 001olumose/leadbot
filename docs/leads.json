@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:36:28+00:00",
+ "generated": "2026-12-09T20:59:39+00:00",
  "count": 40,
  "leads": [
   {
@@ -406,29 +406,6 @@
     "designer",
     "design",
     "packaging"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 36,
-   "title": "Sometimes, video editing looks like this: # kdenlive # videoediting # videoeffects # foss # eonshade",
-   "source": "mastodon #videoediting",
-   "company": "",
-   "location": "Remote / worldwide",
-   "posted": "2026-11-24",
-   "url": "https://mastodon.social/@eonshade/117668516156777802",
-   "matched": [
-    "video edit",
-    "video editing",
-    "video",
-    "editing"
    ],
    "email": "",
    "contact": "link",
@@ -962,6 +939,31 @@
     "social media",
     "video edit",
     "video editing",
+    "editing"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 25,
+   "title": "Create Scroll-Stopping Fitness Reels",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-09",
+   "url": "https://www.freelancer.com/projects/capcut/Create-Scroll-Stopping-Fitness-Reels.html",
+   "matched": [
+    "reels",
+    "editor",
+    "video edit",
+    "video editing",
+    "video",
     "editing"
    ],
    "email": "",
