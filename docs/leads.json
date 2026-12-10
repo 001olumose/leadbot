@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T20:59:39+00:00",
+ "generated": "2026-12-10T00:30:01+00:00",
  "count": 40,
  "leads": [
   {
@@ -711,56 +711,6 @@
    "city": ""
   },
   {
-   "score": 32,
-   "title": "DG ECHO HIP 2027 Lebanon proposal writer consultancy",
-   "source": "reliefweb",
-   "company": "Trócaire",
-   "location": "Lebanon",
-   "posted": "2026-11-25",
-   "url": "https://reliefweb.int/job/4239905/dg-echo-hip-2027-lebanon-proposal-writer-consultancy",
-   "matched": [
-    "proposal writ",
-    "proposal",
-    "design",
-    "translat",
-    "baseline",
-    "assessment"
-   ],
-   "email": "i***@trocaire.org",
-   "contact": "email",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 32,
-   "title": "Breton Document Sourcing for AI Training",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-25",
-   "url": "https://www.freelancer.com/projects/ai-training-data/Breton-Document-Sourcing-for-Training.html",
-   "matched": [
-    "ai training",
-    "ghostwrit",
-    "copywrit",
-    "content writ",
-    "article",
-    "annotation"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
    "score": 31,
    "title": "Modern Graphic Design Support -- 2",
    "source": "freelancer.com",
@@ -849,6 +799,31 @@
     "reels",
     "editing",
     "social media"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 28,
+   "title": "Entry level English content writer and blog writers needed",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-09",
+   "url": "https://www.freelancer.com/projects/blog-writing/Entry-level-English-content-writer.html",
+   "matched": [
+    "content writ",
+    "blog",
+    "copywrit",
+    "article",
+    "proofread",
+    "editing"
    ],
    "email": "",
    "contact": "link",
@@ -974,6 +949,27 @@
    "category": "",
    "need": "",
    "city": ""
+  },
+  {
+   "score": 23,
+   "title": "Flourish Superstores — supermarket in Nigeria",
+   "source": "openstreetmap",
+   "company": "Flourish Superstores",
+   "location": "Nigeria",
+   "posted": "2026-12-10",
+   "url": "https://www.openstreetmap.org/node/11746384743",
+   "matched": [
+    "supermarket",
+    "no website"
+   ],
+   "email": "v***@gmail.com",
+   "contact": "email",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": true,
+   "category": "supermarket",
+   "need": "no website",
+   "city": "Nigeria"
   }
  ]
 }
