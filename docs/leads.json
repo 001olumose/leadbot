@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:30:01+00:00",
+ "generated": "2026-12-10T22:41:00+00:00",
  "count": 40,
  "leads": [
   {
@@ -348,6 +348,30 @@
    "city": ""
   },
   {
+   "score": 37,
+   "title": "🤖 Artificial Intelligence is changing video editing",
+   "source": "mastodon #videoediting",
+   "company": "",
+   "location": "Remote / worldwide",
+   "posted": "2026-12-10",
+   "url": "https://mastodon.social/@macwinstudios/117762608192674661",
+   "matched": [
+    "video edit",
+    "video editing",
+    "video",
+    "editing",
+    "editor"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
    "score": 36,
    "title": "Turn Hours Into Minutes With AI Video editing kills productivity",
    "source": "mastodon #videoediting",
@@ -591,6 +615,29 @@
   },
   {
    "score": 32,
+   "title": "Modern Logo for Packaging",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-10",
+   "url": "https://www.freelancer.com/projects/packaging-design/Modern-Logo-for-Packaging.html",
+   "matched": [
+    "logo",
+    "packaging",
+    "graphic design",
+    "design"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 32,
    "title": "⚡ Remote Freelance Brand Designer at TripActions",
    "source": "mastodon #designjobs",
    "company": "",
@@ -786,6 +833,31 @@
   },
   {
    "score": 30,
+   "title": "Social Media Content Writers Needed",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-10",
+   "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Content-Writers-Needed.html",
+   "matched": [
+    "content writ",
+    "social media",
+    "copywrit",
+    "article",
+    "design",
+    "youtube"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 30,
    "title": "Simple 30-second Promo Video Edit",
    "source": "freelancer.com",
    "company": "",
@@ -900,76 +972,6 @@
    "category": "",
    "need": "",
    "city": ""
-  },
-  {
-   "score": 26,
-   "title": "Social Media Trailer Remodel Videos",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-12-07",
-   "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Trailer-Remodel-Videos.html",
-   "matched": [
-    "video",
-    "social media",
-    "video edit",
-    "video editing",
-    "editing"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 25,
-   "title": "Create Scroll-Stopping Fitness Reels",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-12-09",
-   "url": "https://www.freelancer.com/projects/capcut/Create-Scroll-Stopping-Fitness-Reels.html",
-   "matched": [
-    "reels",
-    "editor",
-    "video edit",
-    "video editing",
-    "video",
-    "editing"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 23,
-   "title": "Flourish Superstores — supermarket in Nigeria",
-   "source": "openstreetmap",
-   "company": "Flourish Superstores",
-   "location": "Nigeria",
-   "posted": "2026-12-10",
-   "url": "https://www.openstreetmap.org/node/11746384743",
-   "matched": [
-    "supermarket",
-    "no website"
-   ],
-   "email": "v***@gmail.com",
-   "contact": "email",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": true,
-   "category": "supermarket",
-   "need": "no website",
-   "city": "Nigeria"
   }
  ]
 }
