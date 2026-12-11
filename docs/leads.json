@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:41:00+00:00",
+ "generated": "2026-12-11T03:02:11+00:00",
  "count": 40,
  "leads": [
   {
@@ -324,30 +324,6 @@
    "city": ""
   },
   {
-   "score": 38,
-   "title": "Brand Identity Design for Kaveri Water Treatment Solutions Visual identity that brings together a distinctive logo, col…",
-   "source": "mastodon #graphicdesign",
-   "company": "",
-   "location": "Remote / worldwide",
-   "posted": "2026-11-26",
-   "url": "https://mastodon.social/@designclans/117681576631907011",
-   "matched": [
-    "brand identity",
-    "logo",
-    "design",
-    "brand",
-    "typography"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
    "score": 37,
    "title": "🤖 Artificial Intelligence is changing video editing",
    "source": "mastodon #videoediting",
@@ -638,6 +614,29 @@
   },
   {
    "score": 32,
+   "title": "UI designer for a modern desktop email app: 3-5 Figma mockups (paid first round)",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-10",
+   "url": "https://www.freelancer.com/projects/ui-design/designer-for-modern-desktop-email.html",
+   "matched": [
+    "figma",
+    "ui design",
+    "designer",
+    "design"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 32,
    "title": "⚡ Remote Freelance Brand Designer at TripActions",
    "source": "mastodon #designjobs",
    "company": "",
@@ -747,6 +746,31 @@
     "web design",
     "wordpress",
     "designer"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 31,
+   "title": "Educational Animated Videos for Students",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-10",
+   "url": "https://www.freelancer.com/projects/2d-animation/Educational-Animated-Videos-for-Students.html",
+   "matched": [
+    "animated",
+    "video",
+    "video edit",
+    "animation",
+    "video editing",
+    "design"
    ],
    "email": "",
    "contact": "link",
@@ -882,6 +906,31 @@
    "city": ""
   },
   {
+   "score": 29,
+   "title": "Text Writing or Editing Help",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-10",
+   "url": "https://www.freelancer.com/projects/copy-editing/Text-Writing-Editing-Help.html",
+   "matched": [
+    "editing",
+    "ghostwrit",
+    "copywrit",
+    "content writ",
+    "technical writ",
+    "proofread"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
    "score": 28,
    "title": "Entry level English content writer and blog writers needed",
    "source": "freelancer.com",
@@ -919,50 +968,6 @@
     "design",
     "graphic design",
     "web design"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 26,
-   "title": "⚡ Remote Intermediate Graphic Designer at Kaseya",
-   "source": "mastodon #graphicdesign",
-   "company": "",
-   "location": "Remote / worldwide",
-   "posted": "2026-12-08",
-   "url": "https://mastodon.social/@Remotely/117748233220752967",
-   "matched": [
-    "graphic design",
-    "designer",
-    "design"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 26,
-   "title": "⚡ Remote Graphic Designer (In-House) at Foundry for Good",
-   "source": "mastodon #designjobs",
-   "company": "",
-   "location": "Remote / worldwide",
-   "posted": "2026-12-08",
-   "url": "https://mastodon.social/@Remotely/117752499614009356",
-   "matched": [
-    "graphic design",
-    "designer",
-    "design"
    ],
    "email": "",
    "contact": "link",
