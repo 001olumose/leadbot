@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T03:02:11+00:00",
+ "generated": "2026-12-11T23:29:36+00:00",
  "count": 40,
  "leads": [
   {
@@ -541,6 +541,31 @@
   },
   {
    "score": 33,
+   "title": "Do You Really Need to Hire a Graphic Designer? Sometimes, No",
+   "source": "mastodon #graphicdesign",
+   "company": "",
+   "location": "Remote / worldwide",
+   "posted": "2026-12-11",
+   "url": "https://sharonbungeidotcom.wordpress.com/2026/12/11/do-you-really-need-to-hire-a-graphic-designer-sometimes-no/",
+   "matched": [
+    "graphic design",
+    "designer",
+    "design",
+    "brand identity",
+    "poster",
+    "typography"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 33,
    "title": "Hairstylist Social Media Content Editing",
    "source": "freelancer.com",
    "company": "",
@@ -857,6 +882,31 @@
   },
   {
    "score": 30,
+   "title": "Social Video Creator for Brand Awareness",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-11",
+   "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Video-Creator-for-Brand.html",
+   "matched": [
+    "video",
+    "brand",
+    "video edit",
+    "video editing",
+    "reels",
+    "editing"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 30,
    "title": "Social Media Content Writers Needed",
    "source": "freelancer.com",
    "company": "",
@@ -920,54 +970,6 @@
     "content writ",
     "technical writ",
     "proofread"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 28,
-   "title": "Entry level English content writer and blog writers needed",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-12-09",
-   "url": "https://www.freelancer.com/projects/blog-writing/Entry-level-English-content-writer.html",
-   "matched": [
-    "content writ",
-    "blog",
-    "copywrit",
-    "article",
-    "proofread",
-    "editing"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 28,
-   "title": "Local Services Website Design",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-12-06",
-   "url": "https://www.freelancer.com/projects/web-design/Local-Services-Website-Design.html",
-   "matched": [
-    "website design",
-    "design",
-    "graphic design",
-    "web design"
    ],
    "email": "",
    "contact": "link",
