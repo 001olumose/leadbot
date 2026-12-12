@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T23:29:36+00:00",
+ "generated": "2026-12-12T02:59:36+00:00",
  "count": 40,
  "leads": [
   {
@@ -17,31 +17,6 @@
     "animated",
     "video",
     "brand"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 49,
-   "title": "Video producer animator audio editor writing and editing and production experience for short film documentary research writing humour provided by emphatic kind and masochistic individual who understands that not just product outcome, but process to create",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-27",
-   "url": "https://www.freelancer.com/projects/animation/Video-producer-animator-audio-editor.html",
-   "matched": [
-    "editor",
-    "research writ",
-    "video",
-    "editing",
-    "ghostwrit",
-    "video edit"
    ],
    "email": "",
    "contact": "link",
@@ -116,31 +91,6 @@
     "graphic design",
     "design",
     "typography"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 44,
-   "title": "Graphic Designer & WordPress Developer Needed",
-   "source": "freelancer.com",
-   "company": "",
-   "location": "Remote",
-   "posted": "2026-11-27",
-   "url": "https://www.freelancer.com/projects/website-development/Graphic-Designer-WordPress-Developer.html",
-   "matched": [
-    "graphic design",
-    "wordpress",
-    "designer",
-    "design",
-    "website design",
-    "brand"
    ],
    "email": "",
    "contact": "link",
@@ -266,31 +216,6 @@
    ],
    "email": "",
    "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
-   "score": 39,
-   "title": "Graphic Designer",
-   "source": "reliefweb",
-   "company": "Médecins Sans Frontières",
-   "location": "Remote",
-   "posted": "2026-11-27",
-   "url": "https://reliefweb.int/job/4240319/graphic-designer",
-   "matched": [
-    "graphic design",
-    "designer",
-    "design",
-    "proposal",
-    "infographic",
-    "typography"
-   ],
-   "email": "a***@london.msf.org",
-   "contact": "email",
    "kind": "gig",
    "qualified": true,
    "prospect": false,
@@ -856,31 +781,6 @@
    "city": ""
   },
   {
-   "score": 31,
-   "title": "Consultancy: Baseline & endline assessment on “Strengthening Regional Pathways to Safe Return, Reintegration and Conflict prevention in MENA”",
-   "source": "reliefweb",
-   "company": "Geneva Call",
-   "location": "Switzerland",
-   "posted": "2026-11-27",
-   "url": "https://reliefweb.int/job/4240320/consultancy-baseline-endline-assessment-strengthening-regional-pathways-safe-return-reintegration-and-conflict-prevention-mena",
-   "matched": [
-    "baseline",
-    "assessment",
-    "case study",
-    "data analysis",
-    "survey",
-    "proposal"
-   ],
-   "email": "",
-   "contact": "link",
-   "kind": "gig",
-   "qualified": true,
-   "prospect": false,
-   "category": "",
-   "need": "",
-   "city": ""
-  },
-  {
    "score": 30,
    "title": "Social Video Creator for Brand Awareness",
    "source": "freelancer.com",
@@ -979,6 +879,94 @@
    "category": "",
    "need": "",
    "city": ""
+  },
+  {
+   "score": 24,
+   "title": "Image and Video Data Tagging",
+   "source": "freelancer.com",
+   "company": "",
+   "location": "Remote",
+   "posted": "2026-12-11",
+   "url": "https://www.freelancer.com/projects/data-annotation/Image-Video-Data-Tagging.html",
+   "matched": [
+    "video",
+    "video edit",
+    "data entry",
+    "excel",
+    "annotation",
+    "video editing"
+   ],
+   "email": "",
+   "contact": "link",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": false,
+   "category": "",
+   "need": "",
+   "city": ""
+  },
+  {
+   "score": 23,
+   "title": "Bake secondary school — school in BAKE",
+   "source": "openstreetmap",
+   "company": "Bake secondary school",
+   "location": "BAKE",
+   "posted": "2026-12-12",
+   "url": "https://www.openstreetmap.org/way/1046183900",
+   "matched": [
+    "school",
+    "no website"
+   ],
+   "email": "y***@gmail.com",
+   "contact": "email",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": true,
+   "category": "school",
+   "need": "no website",
+   "city": "BAKE"
+  },
+  {
+   "score": 23,
+   "title": "Bake primary school — school in Bake",
+   "source": "openstreetmap",
+   "company": "Bake primary school",
+   "location": "Bake",
+   "posted": "2026-12-12",
+   "url": "https://www.openstreetmap.org/way/1046183899",
+   "matched": [
+    "school",
+    "no website"
+   ],
+   "email": "y***@gmail.com",
+   "contact": "email",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": true,
+   "category": "school",
+   "need": "no website",
+   "city": "Bake"
+  },
+  {
+   "score": 23,
+   "title": "Bamboo — restaurant in Ethiopia",
+   "source": "openstreetmap",
+   "company": "Bamboo",
+   "location": "Ethiopia",
+   "posted": "2026-12-12",
+   "url": "https://www.openstreetmap.org/node/7964121488",
+   "matched": [
+    "restaurant",
+    "no website"
+   ],
+   "email": "a***@gmail.com",
+   "contact": "email",
+   "kind": "gig",
+   "qualified": true,
+   "prospect": true,
+   "category": "restaurant",
+   "need": "no website",
+   "city": "Ethiopia"
   }
  ]
 }
